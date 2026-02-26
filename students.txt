@@ -1,0 +1,5 @@
+101,kelly,BSIT,89
+102,emata,BSCS,92
+103,phoeve,BSIT,75
+104,Ann,BSCS,85
+105,laila,BSIT,90
